@@ -1,0 +1,18 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Senja Archipelago Patrol</title>
+<style>html,body{margin:0;height:100%;overflow:hidden;background:#1a2b4a;font-family:Verdana,sans-serif}
+#hud{position:fixed;inset:0;pointer-events:none;color:#ffe9b0}
+#topbar{position:absolute;top:14px;left:50%;transform:translateX(-50%);background:rgba(10,20,40,.55);border:1px solid #ffca6a;border-radius:12px;padding:8px 22px;font-size:20px;font-weight:bold;letter-spacing:2px}
+#instruments{position:absolute;left:18px;bottom:18px;background:rgba(10,20,40,.6);border:1px solid #ffca6a;border-radius:14px;padding:12px 18px;font-size:17px;line-height:1.55}
+#mission{position:absolute;right:18px;top:70px;width:300px;background:rgba(10,20,40,.6);border:1px solid #ffca6a;border-radius:14px;padding:12px 16px;font-size:15px;line-height:1.5}
+#center{position:absolute;left:50%;top:46%;transform:translate(-50%,-50%);text-align:center;font-size:30px;font-weight:bold;text-shadow:0 2px 12px #000}
+#help{position:absolute;right:18px;bottom:18px;background:rgba(10,20,40,.5);border-radius:12px;padding:10px 14px;font-size:13px;line-height:1.5;color:#cfe6ff}
+.bar{height:10px;background:#333;border-radius:5px;margin:3px 0 7px}.fill{height:100%;border-radius:5px;background:linear-gradient(90deg,#ff9d3c,#ffd76a)}</style></head>
+<body><div id="hud">
+<div id="topbar">✈ SENJA ARCHIPELAGO PATROL</div>
+<div id="instruments"></div><div id="mission"></div><div id="center"></div>
+<div id="help">W/S pitch · A/D bank · Shift/Ctrl throttle<br>Space boost · C camera · R restart · Mouse steer</div>
+</div>
+<script src="vendor/three.min.js"></script>
+<script src="src/world.js"></script><script src="src/aircraft.js"></script>
+<script src="src/missions.js"></script><script src="src/hud.js"></script>
+<script src="src/main.js"></script></body></html>
